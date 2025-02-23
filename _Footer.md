@@ -5,3 +5,7 @@ git init
 
 PUSH in cmd
 ![image](https://github.com/user-attachments/assets/43a3d64d-f93a-45e9-afd7-2202eb3dfa80)
+
+push document in github
+![image](https://github.com/user-attachments/assets/c7fad159-eda2-48dc-81ee-eefcd42d99b5)
+
